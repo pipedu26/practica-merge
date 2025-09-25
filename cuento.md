@@ -1,4 +1,5 @@
-El bosque era inmenso
-Un zorro curioso lo exploraba.
+El bosque era inmenso.
+Un zorro astuto y veloz lo exploraba.
 un dia encontro un sendero.
-el sendero llevaba a un punte.
+el sendero llevaba a un puente.
+
